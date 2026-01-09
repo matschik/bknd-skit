@@ -1,3 +1,4 @@
+import type { Kysely } from "kysely";
 import {D1Database} from "../worker-configuration"
 
 // See https://svelte.dev/docs/kit/types#app.d.ts
@@ -5,7 +6,9 @@ import {D1Database} from "../worker-configuration"
 declare global {
 	namespace App {
 		// interface Error {}
-		// interface Locals {}
+		interface Locals {
+			db: Kysely;
+		}
 		// interface PageData {}
 		// interface PageState {}
 		interface Platform {
